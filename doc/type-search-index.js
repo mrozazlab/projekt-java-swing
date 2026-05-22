@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"pl.wit.swing","l":"App"},{"p":"pl.wit.swing","l":"Copyprocess"}];updateSearchResults();
